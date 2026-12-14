@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12",
+ "guncelleme": "2026-12-13",
  "kentler": {
   "istanbul": [
    {
@@ -656,7 +656,16 @@
     "sc_min": 5.0,
     "yagis": 25.6,
     "ruzgar": 33.1,
-    "kod": 80
+    "kod": 80,
+    "ilgi": 2512
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 7.1,
+    "sc_min": 2.1,
+    "yagis": 3.3,
+    "ruzgar": 17.1,
+    "kod": 61
    }
   ],
   "toronto": [
@@ -1314,6 +1323,15 @@
     "sc_min": -0.5,
     "yagis": 0.0,
     "ruzgar": 14.5,
+    "kod": 3,
+    "ilgi": 3178
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 9.4,
+    "sc_min": 4.6,
+    "yagis": 0.0,
+    "ruzgar": 23.7,
     "kod": 3
    }
   ],
@@ -1972,6 +1990,15 @@
     "sc_min": -6.4,
     "yagis": 0.0,
     "ruzgar": 14.8,
+    "kod": 3,
+    "ilgi": 159
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": -3.3,
+    "sc_min": -6.9,
+    "yagis": 0.0,
+    "ruzgar": 9.0,
     "kod": 3
    }
   ],
@@ -2630,7 +2657,16 @@
     "sc_min": 3.4,
     "yagis": 0.4,
     "ruzgar": 18.0,
-    "kod": 51
+    "kod": 51,
+    "ilgi": 486
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 9.9,
+    "sc_min": 5.3,
+    "yagis": 5.4,
+    "ruzgar": 25.2,
+    "kod": 61
    }
   ],
   "laquila": [
@@ -3288,7 +3324,16 @@
     "sc_min": -1.6,
     "yagis": 0.6,
     "ruzgar": 20.0,
-    "kod": 61
+    "kod": 61,
+    "ilgi": 124
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 9.8,
+    "sc_min": -1.6,
+    "yagis": 0.0,
+    "ruzgar": 14.8,
+    "kod": 3
    }
   ],
   "pavia": [
@@ -3946,7 +3991,16 @@
     "sc_min": -1.3,
     "yagis": 0.0,
     "ruzgar": 9.9,
-    "kod": 56
+    "kod": 56,
+    "ilgi": 189
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 5.4,
+    "sc_min": -1.6,
+    "yagis": 0.0,
+    "ruzgar": 6.8,
+    "kod": 3
    }
   ],
   "valencia": [
@@ -4604,7 +4658,16 @@
     "sc_min": 8.2,
     "yagis": 0.0,
     "ruzgar": 8.4,
-    "kod": 2
+    "kod": 2,
+    "ilgi": 966
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 18.0,
+    "sc_min": 5.3,
+    "yagis": 0.0,
+    "ruzgar": 6.8,
+    "kod": 1
    }
   ],
   "atina": [
@@ -5262,7 +5325,16 @@
     "sc_min": 7.8,
     "yagis": 4.4,
     "ruzgar": 12.1,
-    "kod": 95
+    "kod": 95,
+    "ilgi": 1498
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 11.1,
+    "sc_min": 2.2,
+    "yagis": 0.2,
+    "ruzgar": 11.3,
+    "kod": 61
    }
   ],
   "anvers": [
@@ -5920,7 +5992,16 @@
     "sc_min": 4.5,
     "yagis": 1.4,
     "ruzgar": 19.8,
-    "kod": 53
+    "kod": 53,
+    "ilgi": 938
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 9.8,
+    "sc_min": 6.0,
+    "yagis": 5.6,
+    "ruzgar": 24.1,
+    "kod": 63
    }
   ],
   "torino": [
@@ -6578,7 +6659,16 @@
     "sc_min": 1.6,
     "yagis": 0.0,
     "ruzgar": 7.4,
-    "kod": 45
+    "kod": 45,
+    "ilgi": 991
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 8.5,
+    "sc_min": -0.3,
+    "yagis": 0.0,
+    "ruzgar": 4.3,
+    "kod": 3
    }
   ],
   "budapeste": [
@@ -7236,7 +7326,16 @@
     "sc_min": 2.1,
     "yagis": 0.0,
     "ruzgar": 30.6,
-    "kod": 3
+    "kod": 3,
+    "ilgi": 2121
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 5.9,
+    "sc_min": 2.2,
+    "yagis": 4.1,
+    "ruzgar": 21.2,
+    "kod": 61
    }
   ],
   "bordeaux": [
@@ -7894,7 +7993,16 @@
     "sc_min": 5.5,
     "yagis": 0.0,
     "ruzgar": 7.1,
-    "kod": 51
+    "kod": 51,
+    "ilgi": 609
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 15.3,
+    "sc_min": 9.5,
+    "yagis": 0.0,
+    "ruzgar": 11.5,
+    "kod": 3
    }
   ],
   "munih": [
@@ -8552,7 +8660,16 @@
     "sc_min": 0.8,
     "yagis": 0.9,
     "ruzgar": 19.1,
-    "kod": 85
+    "kod": 85,
+    "ilgi": 1712
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 6.6,
+    "sc_min": -0.0,
+    "yagis": 3.6,
+    "ruzgar": 22.2,
+    "kod": 61
    }
   ],
   "sofya": [
@@ -9210,7 +9327,16 @@
     "sc_min": -1.9,
     "yagis": 10.2,
     "ruzgar": 16.5,
-    "kod": 73
+    "kod": 73,
+    "ilgi": 964
+   },
+   {
+    "t": "2026-12-13",
+    "sc_max": 3.1,
+    "sc_min": -3.9,
+    "yagis": 0.0,
+    "ruzgar": 13.7,
+    "kod": 3
    }
   ]
  }
