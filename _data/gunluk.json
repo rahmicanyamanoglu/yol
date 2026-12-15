@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13",
+ "guncelleme": "2026-12-14",
  "kentler": {
   "istanbul": [
    {
@@ -665,7 +665,17 @@
     "sc_min": 2.1,
     "yagis": 3.3,
     "ruzgar": 17.1,
-    "kod": 61
+    "kod": 61,
+    "ilgi": 2741
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 7.8,
+    "sc_min": 1.7,
+    "yagis": 0.0,
+    "ruzgar": 11.3,
+    "kod": 3,
+    "ilgi": 2720
    }
   ],
   "toronto": [
@@ -1332,7 +1342,17 @@
     "sc_min": 4.6,
     "yagis": 0.0,
     "ruzgar": 23.7,
-    "kod": 3
+    "kod": 3,
+    "ilgi": 3243
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 7.7,
+    "sc_min": 2.7,
+    "yagis": 16.4,
+    "ruzgar": 23.4,
+    "kod": 61,
+    "ilgi": 3415
    }
   ],
   "lund": [
@@ -1999,7 +2019,17 @@
     "sc_min": -6.9,
     "yagis": 0.0,
     "ruzgar": 9.0,
-    "kod": 3
+    "kod": 3,
+    "ilgi": 161
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": -1.0,
+    "sc_min": -7.3,
+    "yagis": 0.3,
+    "ruzgar": 11.5,
+    "kod": 73,
+    "ilgi": 253
    }
   ],
   "utrecht": [
@@ -2666,7 +2696,17 @@
     "sc_min": 5.3,
     "yagis": 5.4,
     "ruzgar": 25.2,
-    "kod": 61
+    "kod": 61,
+    "ilgi": 505
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 11.0,
+    "sc_min": 7.5,
+    "yagis": 3.0,
+    "ruzgar": 20.5,
+    "kod": 61,
+    "ilgi": 468
    }
   ],
   "laquila": [
@@ -3333,7 +3373,17 @@
     "sc_min": -1.6,
     "yagis": 0.0,
     "ruzgar": 14.8,
-    "kod": 3
+    "kod": 3,
+    "ilgi": 160
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 9.9,
+    "sc_min": 1.0,
+    "yagis": 0.0,
+    "ruzgar": 8.4,
+    "kod": 45,
+    "ilgi": 155
    }
   ],
   "pavia": [
@@ -4000,7 +4050,17 @@
     "sc_min": -1.6,
     "yagis": 0.0,
     "ruzgar": 6.8,
-    "kod": 3
+    "kod": 3,
+    "ilgi": 207
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 9.8,
+    "sc_min": -0.4,
+    "yagis": 0.0,
+    "ruzgar": 10.8,
+    "kod": 3,
+    "ilgi": 207
    }
   ],
   "valencia": [
@@ -4667,7 +4727,17 @@
     "sc_min": 5.3,
     "yagis": 0.0,
     "ruzgar": 6.8,
-    "kod": 1
+    "kod": 1,
+    "ilgi": 1060
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 19.0,
+    "sc_min": 5.7,
+    "yagis": 0.0,
+    "ruzgar": 6.5,
+    "kod": 0,
+    "ilgi": 1049
    }
   ],
   "atina": [
@@ -5334,7 +5404,17 @@
     "sc_min": 2.2,
     "yagis": 0.2,
     "ruzgar": 11.3,
-    "kod": 61
+    "kod": 61,
+    "ilgi": 1562
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 11.8,
+    "sc_min": 0.0,
+    "yagis": 0.0,
+    "ruzgar": 7.7,
+    "kod": 3,
+    "ilgi": 1807
    }
   ],
   "anvers": [
@@ -6001,7 +6081,17 @@
     "sc_min": 6.0,
     "yagis": 5.6,
     "ruzgar": 24.1,
-    "kod": 63
+    "kod": 63,
+    "ilgi": 980
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 11.4,
+    "sc_min": 6.1,
+    "yagis": 1.3,
+    "ruzgar": 19.1,
+    "kod": 51,
+    "ilgi": 1173
    }
   ],
   "torino": [
@@ -6668,7 +6758,17 @@
     "sc_min": -0.3,
     "yagis": 0.0,
     "ruzgar": 4.3,
-    "kod": 3
+    "kod": 3,
+    "ilgi": 1217
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 10.5,
+    "sc_min": 0.4,
+    "yagis": 0.0,
+    "ruzgar": 5.3,
+    "kod": 3,
+    "ilgi": 1338
    }
   ],
   "budapeste": [
@@ -7335,7 +7435,17 @@
     "sc_min": 2.2,
     "yagis": 4.1,
     "ruzgar": 21.2,
-    "kod": 61
+    "kod": 61,
+    "ilgi": 2210
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 6.4,
+    "sc_min": 0.0,
+    "yagis": 2.1,
+    "ruzgar": 25.6,
+    "kod": 53,
+    "ilgi": 2288
    }
   ],
   "bordeaux": [
@@ -8002,7 +8112,17 @@
     "sc_min": 9.5,
     "yagis": 0.0,
     "ruzgar": 11.5,
-    "kod": 3
+    "kod": 3,
+    "ilgi": 752
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 15.5,
+    "sc_min": 10.2,
+    "yagis": 0.0,
+    "ruzgar": 7.2,
+    "kod": 45,
+    "ilgi": 677
    }
   ],
   "munih": [
@@ -8669,7 +8789,17 @@
     "sc_min": -0.0,
     "yagis": 3.6,
     "ruzgar": 22.2,
-    "kod": 61
+    "kod": 61,
+    "ilgi": 1679
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": 6.1,
+    "sc_min": 5.2,
+    "yagis": 5.2,
+    "ruzgar": 17.6,
+    "kod": 61,
+    "ilgi": 1864
    }
   ],
   "sofya": [
@@ -9336,7 +9466,17 @@
     "sc_min": -3.9,
     "yagis": 0.0,
     "ruzgar": 13.7,
-    "kod": 3
+    "kod": 3,
+    "ilgi": 1016
+   },
+   {
+    "t": "2026-12-14",
+    "sc_max": -0.3,
+    "sc_min": -5.1,
+    "yagis": 0.4,
+    "ruzgar": 4.3,
+    "kod": 71,
+    "ilgi": 1022
    }
   ]
  }
